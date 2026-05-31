@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DANY Idzi | تطبيقات احترافية لأصحاب المشاريع الجادين</title>
+  <meta name="description" content="DANY Idzi - تطبيق احترافي باسم مشروعك، يخدم ويتحط فـ Play Store عاد كتخلص." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --black:#07070a;
+      --dark:#0B0B0F;
+      --card:#11131a;
+      --orange:#FF7A00;
+      --gold:#FFB000;
+      --white:#ffffff;
+      --light:#F7F7F8;
+      --text:#1F2933;
+      --muted:#6B7280;
+      --green:#16A34A;
+      --border:rgba(255,255,255,.12);
+      --shadow:0 24px 80px rgba(0,0,0,.18);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:'Cairo',sans-serif;background:var(--light);color:var(--text);line-height:1.8;overflow-x:hidden}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1180px,92%);margin:auto}
+    .navbar{position:fixed;top:0;right:0;left:0;z-index:999;background:rgba(7,7,10,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
+    .nav-wrap{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .logo{font-weight:900;font-size:1.45rem;letter-spacing:.5px;color:var(--white);direction:ltr}.logo span{color:var(--orange)}
+    .nav-links{display:flex;gap:24px;list-style:none;color:rgba(255,255,255,.78);font-size:.95rem}.nav-links a:hover{color:var(--gold)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;font-weight:800;transition:.25s;border:0;cursor:pointer;white-space:nowrap}
+    .nav-cta{background:linear-gradient(135deg,var(--orange),var(--gold));color:#111;padding:11px 18px;box-shadow:0 12px 30px rgba(255,122,0,.28)}
+    .hero{position:relative;min-height:100vh;padding:140px 0 90px;background:radial-gradient(circle at 20% 20%,rgba(255,122,0,.26),transparent 28%),radial-gradient(circle at 78% 12%,rgba(255,176,0,.18),transparent 26%),linear-gradient(135deg,#050507,#11131a 55%,#060607);color:var(--white);overflow:hidden}
+    .hero:before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,#000,transparent 90%)}
+    .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:48px}
+    .badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.1);border:1px solid var(--border);padding:9px 14px;border-radius:999px;color:#ffe3bb;font-weight:800;margin-bottom:20px}
+    .hero h1{font-size:clamp(2.2rem,5vw,5rem);line-height:1.14;font-weight:900;letter-spacing:-1.5px;margin-bottom:22px}.hero h1 strong{color:var(--gold)}
+    .hero p{font-size:clamp(1.05rem,2vw,1.35rem);color:rgba(255,255,255,.82);max-width:690px;margin-bottom:22px}
+    .guarantee{display:flex;align-items:center;gap:10px;color:#d9ffe7;background:rgba(22,163,74,.14);border:1px solid rgba(22,163,74,.34);width:max-content;max-width:100%;padding:10px 14px;border-radius:18px;font-weight:800;margin-bottom:28px}
+    .btn-primary{background:linear-gradient(135deg,var(--orange),var(--gold));color:#111;padding:16px 26px;box-shadow:0 18px 44px rgba(255,122,0,.33)}
+    .btn-secondary{background:rgba(255,255,255,.1);border:1px solid var(--border);color:#fff;padding:15px 24px}.btn:hover{transform:translateY(-2px)}
+    .hero-buttons{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:32px}
+    .mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:650px}.mini-stat{background:rgba(255,255,255,.08);border:1px solid var(--border);border-radius:22px;padding:16px}.mini-stat b{display:block;color:var(--gold);font-size:1.05rem}.mini-stat span{font-size:.9rem;color:rgba(255,255,255,.68)}
+    .visual{position:relative;min-height:560px}.phone{position:absolute;width:230px;height:460px;background:#0d0f14;border:8px solid #232632;border-radius:38px;box-shadow:var(--shadow);padding:14px;overflow:hidden}.phone:before{content:'';position:absolute;top:8px;right:50%;transform:translateX(50%);width:70px;height:20px;background:#050507;border-radius:0 0 14px 14px;z-index:4}.phone-1{right:35px;top:10px;transform:rotate(6deg)}.phone-2{left:35px;top:82px;transform:rotate(-7deg)}
+    .screen{height:100%;background:#fff;border-radius:28px;color:#111;overflow:hidden;padding:22px 14px}.app-top{height:56px;background:linear-gradient(135deg,var(--orange),var(--gold));border-radius:18px;margin-bottom:14px}.app-card{height:80px;background:#f1f3f5;border-radius:18px;margin:10px 0;position:relative}.app-card:before{content:'';position:absolute;right:12px;top:14px;width:54px;height:54px;border-radius:14px;background:#ddd}.app-card:after{content:'';position:absolute;right:78px;top:20px;width:95px;height:12px;border-radius:10px;background:#ccc;box-shadow:0 24px 0 #ddd}.track{margin-top:40px}.track div{height:18px;border-radius:30px;background:#e8eaee;margin:22px 0}.track div:nth-child(1){background:var(--green)}.track div:nth-child(2){background:var(--orange);width:75%}.dash{position:absolute;left:20px;bottom:0;right:30px;height:210px;background:rgba(255,255,255,.12);border:1px solid var(--border);border-radius:26px;backdrop-filter:blur(12px);padding:18px;box-shadow:var(--shadow)}.dash-row{height:36px;background:rgba(255,255,255,.16);border-radius:12px;margin-bottom:12px}.dash-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.dash-box{height:96px;background:linear-gradient(135deg,rgba(255,122,0,.35),rgba(255,176,0,.12));border-radius:18px}
+    .section{padding:90px 0}.section-head{text-align:center;margin-bottom:44px}.tag{display:inline-block;background:#fff3e6;color:#b45309;font-weight:900;padding:6px 14px;border-radius:999px;margin-bottom:12px}.section-title{font-size:clamp(1.8rem,4vw,3rem);line-height:1.25;font-weight:900;color:#10131a}.section-sub{max-width:760px;margin:14px auto 0;color:var(--muted);font-size:1.07rem}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:#fff;border-radius:28px;padding:28px;box-shadow:0 12px 38px rgba(16,24,40,.08);border:1px solid rgba(17,19,26,.06)}.card .icon{width:54px;height:54px;border-radius:18px;background:linear-gradient(135deg,var(--orange),var(--gold));display:grid;place-items:center;color:#111;font-size:1.45rem;margin-bottom:18px}.card h3{font-size:1.25rem;font-weight:900;margin-bottom:10px}.card p{color:var(--muted)}
+    .dark-section{background:linear-gradient(135deg,#08090d,#171923);color:#fff}.dark-section .section-title{color:#fff}.dark-section .card{background:rgba(255,255,255,.08);border-color:var(--border);box-shadow:none}.dark-section .card p{color:rgba(255,255,255,.72)}
+    .results{grid-template-columns:repeat(4,1fr)}.result-num{font-size:2.3rem;color:var(--orange);font-weight:900;line-height:1;margin-bottom:16px}
+    .steps{max-width:900px;margin:auto;display:grid;gap:16px}.step{display:flex;gap:18px;background:#fff;border-radius:26px;padding:22px;align-items:flex-start;box-shadow:0 10px 30px rgba(16,24,40,.07)}.step-num{min-width:46px;height:46px;border-radius:16px;background:#111;color:var(--gold);display:grid;place-items:center;font-weight:900}.step h3{font-size:1.2rem;font-weight:900}.step p{color:var(--muted)}
+    .guarantee-box{background:linear-gradient(135deg,#062713,#0b3d20);color:#fff;border-radius:36px;padding:54px;text-align:center;box-shadow:var(--shadow);position:relative;overflow:hidden}.guarantee-box:before{content:'';position:absolute;inset:auto -10% -40% -10%;height:220px;background:radial-gradient(circle,rgba(255,255,255,.18),transparent 60%)}.guarantee-box h2{font-size:clamp(1.8rem,4vw,3.2rem);font-weight:900}.guarantee-box p{max-width:760px;margin:14px auto 24px;color:#d9ffe7}.guarantee-pill{display:inline-flex;background:#fff;color:#063d1d;border-radius:999px;padding:12px 20px;font-weight:900}
+    .scarcity{background:#0b0b0f;color:#fff;text-align:center}.scarcity h2{font-size:clamp(2rem,4vw,3.5rem);font-weight:900;margin-bottom:16px}.scarcity p{max-width:830px;margin:auto;color:rgba(255,255,255,.76);font-size:1.12rem}.scarcity .btn{margin-top:28px}
+    .who-grid{grid-template-columns:repeat(4,1fr)}.who-card{text-align:center;padding:24px}.who-card .icon{margin:0 auto 14px}
+    .pricing-card{max-width:640px;margin:auto;text-align:center;border:2px solid rgba(255,122,0,.24)}.pricing-card ul{list-style:none;text-align:right;margin:24px 0}.pricing-card li{padding:10px 0;border-bottom:1px solid #edf0f3}.pricing-card li:before{content:'✓';color:var(--green);font-weight:900;margin-left:10px}.price-note{display:inline-block;background:#111;color:#fff;border-radius:18px;padding:10px 16px;font-weight:900;margin-top:12px}
+    .faq{max-width:900px;margin:auto}.faq-item{background:#fff;border-radius:20px;margin-bottom:12px;overflow:hidden;border:1px solid rgba(17,19,26,.08)}.faq-q{width:100%;background:none;border:0;padding:20px;font:inherit;font-weight:900;text-align:right;display:flex;justify-content:space-between;cursor:pointer}.faq-a{display:none;padding:0 20px 20px;color:var(--muted)}.faq-item.open .faq-a{display:block}
+    .contact{background:#fff}.contact-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:start}.contact-info{background:#111;color:#fff;border-radius:34px;padding:38px;min-height:100%}.contact-info h2{font-size:2.4rem;font-weight:900;line-height:1.2;margin-bottom:14px}.contact-info p{color:rgba(255,255,255,.75)}.form{background:#fff;border-radius:34px;padding:34px;box-shadow:var(--shadow);border:1px solid rgba(17,19,26,.06)}.form label{display:block;font-weight:900;margin-bottom:8px}.form input,.form select,.form textarea{width:100%;padding:14px 16px;border:1px solid #dce1e8;border-radius:16px;font-family:inherit;font-size:1rem;margin-bottom:16px}.form button{width:100%;font-family:inherit;font-size:1rem}
+    .footer{background:#07070a;color:#fff;padding:42px 0;text-align:center}.footer p{color:rgba(255,255,255,.65)}
+    .whatsapp{position:fixed;left:20px;bottom:20px;z-index:1000;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;font-size:1.6rem;box-shadow:0 14px 40px rgba(37,211,102,.4)}
+    @media(max-width:980px){.nav-links,.nav-cta{display:none}.hero-grid,.contact-wrap{grid-template-columns:1fr}.visual{min-height:520px}.grid,.results,.who-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:640px){.hero{padding-top:112px}.mini-stats,.grid,.results,.who-grid{grid-template-columns:1fr}.hero-buttons{flex-direction:column}.btn{width:100%}.visual{min-height:480px}.phone{width:190px;height:390px}.phone-1{right:4px}.phone-2{left:4px}.dash{display:none}.section{padding:64px 0}.guarantee-box{padding:34px 20px}.contact-info,.form{padding:24px;border-radius:24px}}
+  </style>
+</head>
+<body>
+  <a class="whatsapp" href="https://wa.me/212600000000" target="_blank">☎</a>
+  <nav class="navbar"><div class="container nav-wrap"><a class="logo" href="#">DANY <span>Idzi</span></a><ul class="nav-links"><li><a href="#features">المميزات</a></li><li><a href="#work">كيفاش كتخدم</a></li><li><a href="#offer">العرض</a></li><li><a href="#contact">تواصل</a></li></ul><a class="nav-cta" href="#contact">أريد تطبيق لمشروعي</a></div></nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">▶ ننشر تطبيقك على Play Store</div>
+        <h1>حوّل مشروعك إلى <strong>براند احترافي</strong> بتطبيق خاص باسمك</h1>
+        <p>مع DANY Idzi نجهز لك تطبيق احترافي لعرض خدماتك أو منتجاتك، استقبال الطلبات، تنظيم العملاء، ولوحة تحكم لإدارة كل شيء بسهولة.</p>
+        <div class="guarantee">✓ نخدم التطبيق ونحطوه فـ Play Store عاد كتخلص</div>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#contact">أريد تطبيق لمشروعي ←</a><a class="btn btn-secondary" href="#work">شاهد كيف يعمل</a></div>
+        <div class="mini-stats"><div class="mini-stat"><b>تطبيق احترافي</b><span>باسم مشروعك</span></div><div class="mini-stat"><b>الدفع</b><span>بعد ما يخدم</span></div><div class="mini-stat"><b>النشر</b><span>على Play Store</span></div></div>
+      </div>
+      <div class="visual">
+        <div class="phone phone-1"><div class="screen"><div class="app-top"></div><div class="app-card"></div><div class="app-card"></div><div class="app-card"></div></div></div>
+        <div class="phone phone-2"><div class="screen"><div class="app-top"></div><div class="track"><div></div><div></div><div></div><div></div></div><div class="app-card"></div></div></div>
+        <div class="dash"><div class="dash-row"></div><div class="dash-grid"><div class="dash-box"></div><div class="dash-box"></div><div class="dash-box"></div></div></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section"><div class="container"><div class="section-head"><span class="tag">المشكل</span><h2 class="section-title">واش باقي كتسير مشروعك بطريقة عشوائية؟</h2><p class="section-sub">المشكل ماشي فالمشروع ديالك… المشكل أن الطريقة اللي كيبان بها للزبون مازال ما وصلاتش للمستوى اللي تستاهلو.</p></div><div class="grid"><div class="card"><div class="icon">💬</div><h3>الطلبات ضايعة</h3><p>بين WhatsApp والمكالمات وماكاينش تتبع واضح.</p></div><div class="card"><div class="icon">🔁</div><h3>نفس الأسئلة</h3><p>الزبائن كيسولو نفس الأسئلة كل مرة وكيضيع الوقت.</p></div><div class="card"><div class="icon">📉</div><h3>صورة غير احترافية</h3><p>المنافسين كيبانو أقوى بسبب الصورة الرقمية ديالهم.</p></div></div></div></section>
+
+  <section id="features" class="section dark-section"><div class="container"><div class="section-head"><span class="tag">الحل</span><h2 class="section-title">DANY Idzi يطلع مشروعك لمستوى جديد</h2><p class="section-sub">نصممو لك تطبيق خاص باسم مشروعك، فيه كل ما تحتاج باش الزبون يفهم خدمتك، يطلب بسهولة، ويتعامل معاك بثقة.</p></div><div class="grid"><div class="card"><div class="icon">🏷️</div><h3>تطبيق باسم مشروعك</h3><p>اسمك، لوغو ديالك، وألوان البراند ديالك.</p></div><div class="card"><div class="icon">🛒</div><h3>طلبات منظمة</h3><p>استقبال الطلبات وتتبعها بطريقة واضحة.</p></div><div class="card"><div class="icon">📊</div><h3>لوحة تحكم</h3><p>إدارة المنتجات، العملاء، والطلبات بسهولة.</p></div><div class="card"><div class="icon">📱</div><h3>منيو / كتالوج</h3><p>عرض الخدمات أو المنتجات بالصور والأسعار.</p></div><div class="card"><div class="icon">🔔</div><h3>إشعارات وتواصل</h3><p>تجربة سهلة للزبون وصاحب المشروع.</p></div><div class="card"><div class="icon">▶</div><h3>نشر Play Store</h3><p>نجهزو النشر باش التطبيق يبان بشكل رسمي.</p></div></div></div></section>
+
+  <section class="section"><div class="container"><div class="section-head"><span class="tag">النتيجة</span><h2 class="section-title">شنو غادي تحصل عليه؟</h2><p class="section-sub">الزبون كيحكم عليك من أول نظرة. ملي يشوف عندك تطبيق باسمك، كيحس أنك مشروع جدي، منظم، وقابل للثقة.</p></div><div class="grid results"><div class="card"><div class="result-num">01</div><h3>براند أقوى</h3><p>مشروعك يبان احترافي.</p></div><div class="card"><div class="result-num">02</div><h3>ثقة أكثر</h3><p>الزبائن كيثيقو فيك بسرعة.</p></div><div class="card"><div class="result-num">03</div><h3>طلبات منظمة</h3><p>مايبقاش الصداع والعشوائية.</p></div><div class="card"><div class="result-num">04</div><h3>تميّز</h3><p>تبان سابق المنافسين.</p></div></div></div></section>
+
+  <section id="work" class="section"><div class="container"><div class="section-head"><span class="tag">العملية</span><h2 class="section-title">كيفاش كتخدم العملية؟</h2></div><div class="steps"><div class="step"><div class="step-num">1</div><div><h3>كتراسلنا</h3><p>وتعطينا نوع المشروع ديالك وشنو باغي التطبيق يدير.</p></div></div><div class="step"><div class="step-num">2</div><div><h3>كنخططو ونصممو</h3><p>واجهة احترافية مناسبة للبراند ديالك.</p></div></div><div class="step"><div class="step-num">3</div><div><h3>كنبرمجو ونجرّبو</h3><p>التطبيق ولوحة التحكم حتى يخدمو مزيان.</p></div></div><div class="step"><div class="step-num">4</div><div><h3>كننشروه فـ Play Store</h3><p>ومن بعد ما يخدم ويتنشر عاد كتخلص.</p></div></div></div></div></section>
+
+  <section class="section"><div class="container"><div class="guarantee-box"><h2>الضمان ديالنا واضح</h2><p>ما كتخلص حتى يخدم التطبيق ديالك ويتحط فـ Play Store. حنا ما كنبيعوش وعود، كنقدمو نتيجة واضحة.</p><span class="guarantee-pill">خدم أولاً، تأكد من النتيجة، عاد خلص</span></div></div></section>
+
+  <section class="section scarcity"><div class="container"><h2>هاد الخدمة ماشي لأي واحد</h2><p>كنخدمو غير مع أصحاب المشاريع الجادين اللي باغيين يطورو البيزنس ديالهم ويبانو بمستوى احترافي قدام العملاء. إذا كنت باغي تبقى خدام بالعشوائية، هاد الخدمة ماشي ليك. أما إذا كنت باغي تبني براند قوي، حنا نعاونوك.</p><a class="btn btn-primary" href="#contact">أنا جاد وباغي نطور مشروعي</a></div></section>
+
+  <section class="section"><div class="container"><div class="section-head"><span class="tag">مناسب لـ</span><h2 class="section-title">أي مشروع باغي تطبيق خاص</h2></div><div class="grid who-grid"><div class="card who-card"><div class="icon">🍽️</div><h3>مطاعم وكافيهات</h3></div><div class="card who-card"><div class="icon">💇</div><h3>صالونات التجميل</h3></div><div class="card who-card"><div class="icon">👕</div><h3>محلات الملابس</h3></div><div class="card who-card"><div class="icon">🛠️</div><h3>خدمات محلية</h3></div><div class="card who-card"><div class="icon">🧁</div><h3>حلويات وعصائر</h3></div><div class="card who-card"><div class="icon">🏢</div><h3>وكالات</h3></div><div class="card who-card"><div class="icon">🛍️</div><h3>متاجر</h3></div><div class="card who-card"><div class="icon">🚀</div><h3>أي مشروع جاد</h3></div></div></div></section>
+
+  <section id="offer" class="section dark-section"><div class="container"><div class="section-head"><span class="tag">العرض</span><h2 class="section-title">العرض بسيط وواضح</h2><p class="section-sub">الثمن كيتحدد حسب الخصائص اللي محتاج، ولكن الدفع كيكون من بعد ما يخدم التطبيق ويتنشر على Play Store.</p></div><div class="card pricing-card"><h3>العرض المميز</h3><span class="price-note">السعر حسب نوع المشروع</span><ul><li>تطبيق احترافي باسم مشروعك</li><li>تصميم مخصص حسب هويتك</li><li>لوحة تحكم كاملة</li><li>نشر على Play Store</li><li>دفع بعد ما يخدم</li></ul><a class="btn btn-primary" href="#contact">خذ تصور مجاني</a></div></div></section>
+
+  <section class="section"><div class="container"><div class="section-head"><span class="tag">FAQ</span><h2 class="section-title">أسئلة شائعة</h2></div><div class="faq"><div class="faq-item open"><button class="faq-q">واش التطبيق يكون باسم مشروعي؟ <span>⌄</span></button><div class="faq-a">إيه، التطبيق كيكون باسم مشروعك وشعارك وهويتك.</div></div><div class="faq-item"><button class="faq-q">واش نخلص قبل ما يخدم؟ <span>⌄</span></button><div class="faq-a">لا، الدفع كيكون من بعد ما يخدم التطبيق ويتنشر على Play Store.</div></div><div class="faq-item"><button class="faq-q">واش يصلح لغير المطاعم؟ <span>⌄</span></button><div class="faq-a">إيه، يصلح للمطاعم، الصالونات، المحلات، الخدمات، وأي مشروع باغي تطبيق خاص.</div></div></div></div></section>
+
+  <section id="contact" class="section contact"><div class="container contact-wrap"><div class="contact-info"><span class="tag">تواصل معنا</span><h2>ابدأ الآن وحوّل مشروعك</h2><p>أرسل لنا المعلومات ديالك وغادي نرجعو لك بتصور مجاني لتطبيقك.</p></div><form class="form" onsubmit="sendWhatsApp(event)"><label>الاسم الكامل</label><input id="name" required placeholder="أدخل الاسم ديالك"><label>رقم الهاتف / WhatsApp</label><input id="phone" required placeholder="06XXXXXXXX"><label>نوع المشروع</label><select id="business" required><option value="">اختار نوع مشروعك</option><option>مطعم / كافيه</option><option>صالون تجميل</option><option>محل ملابس</option><option>خدمات محلية</option><option>مشروع آخر</option></select><label>شنو باغي التطبيق يدير؟</label><textarea id="details" required rows="4" placeholder="شرح قصير..."></textarea><button class="btn btn-primary" type="submit">أرسل الطلب ديالك</button></form></div></section>
+
+  <footer class="footer"><div class="container"><div class="logo">DANY <span>Idzi</span></div><p>تطبيقات احترافية لأصحاب المشاريع الجادين</p></div></footer>
+
+  <script>
+    document.querySelectorAll('.faq-q').forEach(btn=>btn.addEventListener('click',()=>btn.parentElement.classList.toggle('open')));
+    function sendWhatsApp(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value;
+      const phone=document.getElementById('phone').value;
+      const business=document.getElementById('business').value;
+      const details=document.getElementById('details').value;
+      const msg=`سلام، بغيت تطبيق لمشروعي%0Aالاسم: ${name}%0Aالهاتف: ${phone}%0Aنوع المشروع: ${business}%0Aشنو بغيت التطبيق يدير: ${details}`;
+      window.open(`https://wa.me/212600000000?text=${msg}`,'_blank');
+    }
+  </script>
+</body>
+</html>
